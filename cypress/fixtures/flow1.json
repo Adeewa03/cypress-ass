@@ -1,0 +1,18 @@
+{
+  "valid": {
+    "fullName": "Adeleke Adesewa",
+    "email": "adelekeadesewadeb@gmail.com",
+    "phone": "8143449389",
+    "password": "!ivaccess1"
+  },
+
+  "invalid": {
+    "fullName": "Adeleke Adesewa",
+    "email": "adelekeadesewadeb@gmail",
+    "phone": "8143449384",
+    "password": "!ivaccess1"
+  },
+  "weakPassword": "1234",
+  "existingEmail": "adelekeadesewadeb@gmail.com",
+  "noZeroPhone": "08012345678"
+}
