@@ -1,0 +1,23 @@
+
+{
+  "validEvent": {
+    "name": "Cypress Automation Test Event",
+    "date": "2030-06-15",
+    "time": "14:00",
+    "venue": "Lagos Conference Centre",
+    "capacity": "150",
+    "seats": "4",
+    "description": "An event created for Cypress automation testing.",
+    "banner": "cypress/fixtures/Thank you design.jpg.jpeg"
+  },
+  "pastEvent": {
+    "name": "Past Date Test Event",
+    "date": "2020-01-01",
+    "time": "12:00",
+    "venue": "Lagos Conference Centre",
+    "capacity": "100",
+    "seats": "2",
+    "description": "Testing event creation with a past date.",
+    "banner": "cypress/fixtures/Thank you design.jpg.jpeg"
+  }
+}
